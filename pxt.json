@@ -1,5 +1,6 @@
 {
     "name": "Galaxium",
+    "version": "0.0.1",
     "description": "open the link to play my game",
     "dependencies": {
         "device": "*",
